@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Binaries & PyInstaller build
+*.exe
+dist/
+build/
+
+# Runtime & Logs
+Logs/
+*.etl
+*_state.json
+*device_list.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
